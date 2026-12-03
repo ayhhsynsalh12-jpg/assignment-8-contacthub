@@ -1,0 +1,153 @@
+.body {
+  margin: 0;
+}
+img {
+  width: 100%;
+}
+* {
+  box-sizing: border-box;
+}
+.Contact-1{
+  border-radius: 8px; transition: 0.3s;
+    background: linear-gradient(90deg, #7d25fe, #5338f7);
+}
+.Contact-1:hover{
+  transform: translateY(-4px); box-shadow: 0 2px 8px #8022fe;
+   
+
+}
+
+.bg-none{
+background-color:  #fdfdfe;
+border-radius: 4px;
+height: 40px;
+}
+.bg-none:hover{
+  background-color: #f3f4f6;border-radius: 5px;
+}
+.navbar-expand-lg{
+  background-color: #fcfcfd;
+}
+/* كلاس الألوان */
+.purple-style {
+
+    background-color: #5d35f9;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(128, 34, 254, 0.3);
+}
+
+/* كلاس المربع والتنسيق */
+.icon-bo {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+
+.icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    margin-left: 10px;
+  
+}
+
+.usee-style{
+    background-color: #1c6bff;
+    color: #ffffff;
+    box-shadow: 0 4px 12px #1c6bff4f;}
+    .TotalTotal{
+font-family: Inter, sans-serif;
+font-size: 12px;
+font-weight: 500;
+line-height: 16px;
+letter-spacing: 0.3px;
+color: #6a7282;
+margin-left: 20px;
+    }
+    .zero{
+font-family: Inter, sans-serif;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+color: #101828;margin-left: 20px;
+    }
+    .us-style{
+    background-color: #fa1548;
+    color: #ffffff;
+    box-shadow: 0 4px 12px #fa15474a;}
+     .use-style{
+    background-color: #ff9200;
+    color: #ffffff;
+    box-shadow: 0 4px 12px #ff910031;}
+    .list-group-item { border: none;padding: 45px 5px;
+          --bs-list-group-active-bg: #fff8ed;}
+.colore{
+background-color: #fef2f2 !important;
+}
+
+         .list-group-item.active {padding-top: 15px;padding-bottom: 15px;
+    z-index: 2;
+    color: var(--bs-list-group-active-color);
+    background-color: var(--bs-list-group-active-bg);
+    border-color: #f3f4f6;
+}
+
+.list-group{
+border-radius: 15px;
+  box-shadow:0 4px 12px rgba(0, 0, 0, 0.238);
+}
+.ho-bo:hover {
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.238);
+}
+.bo-botton{
+  background-color: #ffffff;
+  border: #e5e7eb 1px solid;
+}
+
+.bo-botton {
+  transition: border-color 0.2s ease;
+  outline: none;
+  box-shadow: none;
+}
+
+.bo-botton:hover,
+.bo-botton:focus,
+.bo-botton:active {
+  border: none;
+  outline: none;
+border: #7f22fe 1px solid;box-shadow: 0px 4px 12px #7e22fe4f ;
+}
+
+
+.custom-input:hover,
+.form-select:hover {
+  border-color: #7606e4;
+}
+
+.custom-input:focus,
+.form-select:focus {
+  border-color: #7606e4;
+  box-shadow: 0 0 0 3px rgba(118, 6, 228, 0.12);
+  outline: none;
+}
+
+/* Remove arrow from Group */
+select.form-select {
+  appearance: none;
+  background-image: none;
+}
+
+/* Remove resize handle from Textarea */
+textarea {
+  resize: none;
+}
+
